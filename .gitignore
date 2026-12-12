@@ -1,0 +1,33 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+release/
+src-tauri/target/
+src-tauri/gen/
+
+# OpenCode & AI agent artifacts (never track in repository)
+.opencode/
+.opencode*
+opencode.json
+opencode.jsonc
+.claude/
+CLAUDE.md
+AGENTS.md
+.playwright-mcp/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local secrets / env
+.env
+.env.*
+!.env.example
